@@ -1,0 +1,255 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portifolio</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css">
+    <link rel="stylesheet" href="CSS/style.css">
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.7.1/jquery.min.js"></script>
+    <script type="text/javascript"
+        src="https://cdn.jsdelivr.net/npm/@emailjs/browser@4/dist/email.min.js"></script>
+   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/boxicons/2.1.0/css/boxicons.min.css">
+   <link rel="stylesheet" type="text/css" href="https://cdn.jsdelivr.net/npm/toastify-js/src/toastify.min.css">
+   
+</head>
+<body>
+   <!---Cabeçalho seção do codigo-->
+   <header>
+    <div class="logo"><a href="#">Portifo<span>lio.</span></a></div>
+    <ul class="menu">
+        <li>
+            <a href="#home">
+                <button>
+                    <span>Home</span>
+                    <span class="fa-solid fa-house"></span>
+                </button>
+            </a>
+        </li>
+        <li>
+            <a href="#about">
+                <button>
+                    <span>Sobre</span>
+                    <span class="fa-solid fa-address-card"></span>
+                </button>
+            </a>
+        </li>
+        <li>
+            <a href="#services">
+                <button>
+                    <span>Serviços</span>
+                    <span class="fa-solid fa-sliders"></span>
+                </button>
+            </a>
+        </li>
+        <li>
+            <a href="#portfolio">
+                <button>
+                    <span>Portifolio</span>
+                    <span class="fa-solid fa-mountain"></span>
+                </button>
+            </a>
+        </li>
+        <li>
+            <a href="#contact">
+                <button>
+                    <span>Contacto</span>
+                    <span class="fa-solid fa-headset"></span>
+                </button>
+            </a>
+        </li>
+    </ul>
+    <div class="menu-btn">
+        <i class="fas fa-bars"></i>
+    </div>
+   </header>
+   <!--Section codigo--> 
+   <section class="home" id="home">
+    <div class="featured-text">
+        <div class="hello">
+            <p>OLÁ, EU SOU</p>
+        </div>
+        <div class="fatured-name">
+            <span id="SliderValue"></span>
+        </div>
+        <div class="fatured-text-info">
+            <p>Meu nome é Lambu Kiala! sou desenvolvedor Front-end com +2 anos de experiencia.</p>
+        </div>
+        <div class="social_icons">
+            <a href="#"><i class="fab fa-twitter" style="color:crimson;"></i></a>
+            <a href="#"><i class="fab fa-dribbble" style="color:crimson;"></i></a>
+            <a href="https://www.linkedin.com/in/lambu-kapela-kiala-a774042b5?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=android_app"><i class="fab fa-linkedin" style="color:crimson;"></i></a>
+        </div>
+    </div>
+    <div class="home-img">
+        <img src="imagem/perfil.jpg" alt="">
+    </div>
+   </section>
+   <!--section sobre mim-->
+   <section class="about" id="about">
+    <div class="max-width">
+        <div class="about-container">
+            <div class="about">
+                <h1 class="title_h1">SOBRE ME</h1>
+                <P>Olá, sou um desenvolvedor Front-end apaixonado e comprometido em criar experiencias digitais incriveis.Com habilidades em HTML, CSS e um pouco de JavaScript.</P>
+                <div class="about_social">
+            <a href="#"><i class="fab fa-twitter" style="color:crimson;"></i></a>
+            <a href="#"><i class="fab fa-dribbble" style="color:crimson;"></i></a>
+            <a href="https://www.linkedin.com/in/lambu-kapela-kiala-a774042b5?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=android_app"><i class="fab fa-linkedin" style="color:crimson;"></i></a>
+        </div>
+         <a href="curriculo/Curriculo_Lambu_Kiala_Moderno.pdf" download="Curriculo_Lambu_Kiala_Moderno.pdf" class="btn-b">Download Cv</a>
+            </div>   
+        </div>
+    </div>
+   </section>
+   <!--Section meus serviços-->
+   <section class="services" id="services">
+    <h2 class="heading">Meus <span>Serviços</span></h2>
+    <div class="serv-content">
+        <div class="services-list">
+            <div>
+                <i class="fa-brands fa-app-store"></i>
+                <h2>Desenvolvimento de Aplicativos</h2>
+                <p></p>
+                <a href="https://www.linkedin.com/in/lambu-kapela-kiala-a774042b5?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=android_app">Saber mais</a>
+            </div>
+            <div>
+                <i class="fa-solid fa-code"></i>
+                <h2>Desenvolvimento Web</h2>
+                <p></p>
+                <a href="https://www.linkedin.com/in/lambu-kapela-kiala-a774042b5?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=android_app">Saber mais</a>
+            </div>
+            <div>
+                <i class="fa-solid fa-server"></i>
+                <h2>Desenvolvimento Backend</h2>
+                <p></p>
+                <a href="https://www.linkedin.com/in/lambu-kapela-kiala-a774042b5?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=android_app">Saber mais</a>
+            </div>
+        </div>
+    </div>
+   </section>
+   <!--Portifolio section code-->
+   <section class="portfolio" id="portfolio">
+    <h2 class="heading">Meu <span>Portifolio</span></h2>
+    <div class="portfolio-content">
+        <div class="row">
+            <img src="imagem/img06.jpg" alt="">
+            <div class="main-row">
+                <div class="row-text">
+                    <h5>Web</h5>
+                </div>
+                <div class="row-icon">
+                    <a href="https://github.com/lambukiala">
+                    <i class="bx bxl-github"></i>
+                    </a>
+                </div>
+            </div>
+            <h4>Desenvolvimento de Websites</h4>
+        </div>
+         <div class="row">
+            <img src="imagem/img01.png" alt="">
+            <div class="main-row">
+                <div class="row-text">
+                    <h5>Web</h5>
+                </div>
+                <div class="row-icon">
+                    <a href="https://github.com/lambukiala">
+                    <i class="bx bxl-github"></i>
+                    </a>
+                </div>
+            </div>
+            <h4>Desenvolvimento de Websites</h4>
+        </div>
+         <div class="row">
+            <img src="imagem/img02.png" alt="">
+            <div class="main-row">
+                <div class="row-text">
+                    <h5>Web</h5>
+                </div>
+                <div class="row-icon">
+                    <a href="https://github.com/lambukiala">
+                    <i class="bx bxl-github"></i>
+                    </a>
+                </div>
+            </div>
+            <h4>Desenvolvimento de Websites</h4>
+        </div>
+         <div class="row">
+            <img src="imagem/img03.png" alt="">
+            <div class="main-row">
+                <div class="row-text">
+                    <h5>Web</h5>
+                </div>
+                <div class="row-icon">
+                    <a href="https://github.com/lambukiala">
+                    <i class="bx bxl-github"></i>
+                    </a>
+                </div>
+            </div>
+            <h4>Desenvolvimento de Websites</h4>
+        </div>
+         <div class="row">
+            <img src="imagem/img04.png" alt="">
+            <div class="main-row">
+                <div class="row-text">
+                    <h5>Web</h5>
+                </div>
+                <div class="row-icon">
+                    <a href="https://github.com/lambukiala">
+                    <i class="bx bxl-github"></i>
+                    </a>
+                </div>
+            </div>
+            <h4>Desenvolvimento de Websites</h4>
+        </div>
+        <div class="row">
+            <img src="imagem/img05.png" alt="">
+            <div class="main-row">
+                <div class="row-text">
+                    <h5>Web</h5>
+                </div>
+                <div class="row-icon">
+                    <a href="https://github.com/lambukiala">
+                    <i class="bx bxl-github"></i>
+                    </a>
+                </div>
+            </div>
+            <h4>Desenvolvimento de Websites</h4>
+        </div>
+    </div>
+   </section>
+   <!--Section contatos codigo-->
+   <section class="contact" id="contact">
+    <h2 class="heading">Contact <span>Me</span></h2>
+    <form method="post" id="contact_form">
+        <div class="input-box">
+            <input type="text" id="name" name="name" placeholder="Nome completo">
+            <input type="email" id="email" name="email" placeholder="Email">
+        </div>
+
+        <div class="input-box">
+
+            <input type="number" id="number" name="number" placeholder="Telefone">
+            <input type="text" id="subject" name="subject" placeholder="Assunto">
+
+        </div>
+         <textarea id="message" name="message" cols="30" rows="10" placeholder="Escreva aqui"></textarea>
+         <input type="submit" id="submit_Button" value="Enviar mensagem" class="btn-t">
+    </form>
+   </section>
+   <!--Footer code-->
+   <footer class="footer">
+    <div class="social">
+        <a href="https://github.com/lambukiala"><i class="bx bxl-github"></i></a>
+        <a href="https://www.linkedin.com/in/lambu-kapela-kiala-a774042b5?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=android_app"><i class="bx bxl-linkedin"></i></a>
+        <a href="https://www.instagram.com/lambu_kiala?igsh=cmwzbzQ3cnFleHBs"><i class="bx bxl-instagram"></i></a>
+    </div>
+    <p class="copyright">
+        &copy; Lambu Kiala | All Rights Reserved
+    </p>
+   </footer>
+   <script src="https://unpkg.com/scrollreveal"></script>
+   <script type="text/javascript" src="https://cdn.jsdelivr.net/npm/toastify-js"></script>
+   <script src="javascript/script.js"></script>
+</body>
+</html>
